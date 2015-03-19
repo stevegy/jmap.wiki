@@ -9,7 +9,7 @@ Now, it can map the URI to Class and Method
 /jmap/main/login
 
 /jmap is a web context path, /main is the servlet map path that servlet map pattern is /main/*, this URI will be mapped to Controller Class package.prefixname.controller.Main and the Method name is Login. See the source code snippet below, you may find it in the source file net.javaonrails.webnav.test.controller.Main.java.
-
+    
 package net.javaonrails.webnav.test.controller;
 ...
 public class Main extends ControllerBase {
@@ -38,6 +38,7 @@ public class Main extends ControllerBase {
     }
 ...
 }
+    
 In that full Class name the controller is a fixed prefix. And the net.javaonrails.webnav.test. is the package prefix name.
 
 Until now, the only thing needs to config is the 'package.prefixname', because the java package name rule, many developers are required to use some company name plus project name as the package prefix name.
