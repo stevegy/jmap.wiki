@@ -1,7 +1,7 @@
 Java On Rails
 It has a little bit Rails like and has some annotations for automatic form fields validation, and ... it's very small and quick. You don't need to know anything about the Spring or Struts and this framework do not depends on Spring or Struts. It only depends on apache java commons library and common java web container like tomcat or jetty. You can browse the source code WEB-INF/lib to check these jars. It's a really ligth and simple way. But, if you like, you can add your Spring support to your web application use this framework freely.
 
-Currently, you may browse or checkout the source code here http://code.google.com/p/jmap/source/browse/, or go to Wiki JavaOnRails, FAQs to know more. I'm constructing a web site on the JavaOnRails for more contents in future.
+Currently, you may browse or checkout the source code here, or go to Wiki JavaOnRails, FAQs to know more. I'm constructing a web site on the JavaOnRails for more contents in future.
 
 Since the Jan 2014, Google code has stopped the file download in project host. I have moved the jar file download to Google Drive. The current version is r78.
 
