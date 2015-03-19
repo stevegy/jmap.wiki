@@ -9,35 +9,35 @@ Now, it can map the URI to Class and Method
 /jmap/main/login
 
 /jmap is a web context path, /main is the servlet map path that servlet map pattern is /main/*, this URI will be mapped to Controller Class package.prefixname.controller.Main and the Method name is Login. See the source code snippet below, you may find it in the source file net.javaonrails.webnav.test.controller.Main.java.
-`package net.javaonrails.webnav.test.controller;`
-`...`
-`public class Main extends ControllerBase {`
-`...`
-    `@CreateBean(beanClassName="net.javaonrails.webnav.test.bean.main.Login", requestAttrName="MainLogin")`
-    `public void Login() {`
-        `try {`
-            `// If you use @CreateBean(false), you have to write 2 line code below.`
-            `// Login login = (Login) createBean();`
-            `// this.getRequest().setAttribute("MainLogin", login);`
-            `// this request scope object may be used in jsp for data display.            `
-            `Login login = (Login) getRequest().getAttribute("MainLogin");`
+package net.javaonrails.webnav.test.controller;
+    package net.javaonrails.webnav.test.controller;
+    ...
+    public class Main extends ControllerBase {
+    ...
+        @CreateBean(beanClassName="net.javaonrails.webnav.test.bean.main.Login", requestAttrName="MainLogin")
+        public void Login() {
+            try {
+                // If you use @CreateBean(false), you have to write 2 line code below.
+                // Login login = (Login) createBean();
+                // this.getRequest().setAttribute("MainLogin", login);
+                // this request scope object may be used in jsp for data display.            
+                Login login = (Login) getRequest().getAttribute("MainLogin");
 
-            `// the "p" is a HashMap for jsp file include`
-            `this.p.put("pageContent", "/mains/login.jsp");`
-            `this.p.put("title", "Login " + getRequest().getMethod() + `
-               `" hint string is " + this.getUrlHint());`
+                // the "p" is a HashMap for jsp file include
+                this.p.put("pageContent", "/mains/login.jsp");
+                this.p.put("title", "Login " + getRequest().getMethod() + 
+                   " hint string is " + this.getUrlHint());
 
-            `// the method "render" takes a string like "/mains/index.jsp"`
-            `// in this case, INDEX_JSP is a final static string in class "Main"`
-            `// you can refer to the /mains/index.jsp to understand the usage of HashMap "p"`
-            `this.render(INDEX_JSP);`
-        `} catch(Exception ex) {`
-            `ex.printStackTrace();`
-        `}    `
-    `}`
-`...`
-`}`
-    
+                // the method "render" takes a string like "/mains/index.jsp"
+                // in this case, INDEX_JSP is a final static string in class "Main"
+                // you can refer to the /mains/index.jsp to understand the usage of HashMap "p"
+                this.render(INDEX_JSP);
+            } catch(Exception ex) {
+                ex.printStackTrace();
+            }    
+        }
+    ...
+    }
 In that full Class name the controller is a fixed prefix. And the net.javaonrails.webnav.test. is the package prefix name.
 
 Until now, the only thing needs to config is the 'package.prefixname', because the java package name rule, many developers are required to use some company name plus project name as the package prefix name.
