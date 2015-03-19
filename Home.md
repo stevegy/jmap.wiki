@@ -1,1 +1,1 @@
-Welcome to the jmap wiki!
+Welcome to the jmap wiki![[Java on Rails]]
