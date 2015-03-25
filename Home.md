@@ -3,11 +3,10 @@ Java On Rails It has a little bit Rails like and has some annotations for automa
 
 Currently, you may browse or checkout the source code here, or go to Wiki JavaOnRails, FAQs to know more. I'm constructing a web site on the JavaOnRails for more contents in future.
 
-Since the Jan 2014, Google code has stopped the file download in project host. I have moved the jar file download to Google Drive. The current version is r78.
 
-Now, it can map the URI to Class and Method /jmap/main/login
+Now, it can map the URI to Class and Method. For example the URI is /jmap/main/login
 
-/jmap is a web context path, /main is the servlet map path that servlet map pattern is /main/*, this URI will be mapped to Controller Class package.prefixname.controller.Main and the Method name is Login. See the source code snippet below, you may find it in the source file net.javaonrails.webnav.test.controller.Main.java.
+/jmap is a web context path which is the every Java servlet start point, /main is the servlet map path that servlet map pattern is /main/*, this URI will be mapped to Controller Class package.prefixname.controller.Main and the Method name is Login. See the source code snippet below, you may find it in the source file net.javaonrails.webnav.test.controller.Main.java.
 
     package net.javaonrails.webnav.test.controller;
     ...
