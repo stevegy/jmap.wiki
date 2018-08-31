@@ -12,6 +12,8 @@ Now, it can map the URI to Class and Method. For example the URI is /jmap/main/l
     ...
     public class Main extends ControllerBase {
     ...
+        private final static String INDEX_JSP = "/mains/index.jsp";
+
         @CreateBean(beanClassName="net.javaonrails.webnav.test.bean.main.Login", requestAttrName="MainLogin")
         public void Login() {
             try {
